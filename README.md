@@ -1,28 +1,80 @@
-# Final Project Portfolio
+# Franzennel C. Cabataña — Portfolio
 
-Franzennel C. Cabataña · IT 110 · Caraga State University
-
-[Source repository](https://github.com/franzennel-cabatana/Final-Project) · [GitHub Pages address once enabled](https://franzennel-cabatana.github.io/Final-Project/)
-
-This portfolio features [AirLink](https://airlink-frontend-n4tg.onrender.com/), [Rent-A-Cos](https://github.com/franzennel-cabatana/Rent-A-Cos), and [Home Protection System](https://github.com/franzennel-cabatana/CSC126Midterms). Creative Work has separate Art and Cosplay galleries.
-
-## Run locally
-
-Run `python3 -m http.server 3000` from this folder and open http://localhost:3000/. Both pages use HTTP to fetch data/portfolio.json.
+A personal portfolio for Franzennel C. Cabataña, a 3rd-year IT student and web
+designer. The site presents selected projects, skills, education, contact
+information, and creative work.
 
 ## Features
 
-Semantic HTML5, responsive CSS Grid and Flexbox, vanilla JavaScript and JSON. The homepage includes a mobile menu, active navigation, project filters, a copy-email button and smooth scrolling with reduced-motion support. The script checks the HTTP response and displays loading and error messages.
+- Responsive layout built with HTML, CSS Grid, and Flexbox
+- Portfolio content loaded from `data/portfolio.json`
+- Project category filters
+- Active navigation section highlighting
+- Mobile navigation menu
+- Email copy button
+- Creative artwork and cosplay galleries
+- Smooth navigation and reduced-motion support
 
-## Editing content
+## Lotus theme
 
-Update personalInfo, skills, education, projects and socialLinks in data/portfolio.json. To demonstrate dynamic rendering, duplicate one project object in the array, change its title and link, save and refresh. Its card and category appear automatically. Use trusted content.
+The home and creative pages share the glass panels and gradient navigation in
+`css/style.css`. The local Pixelify Sans font is distributed under the SIL
+Open Font License in `fonts/OFL.txt`. The pixel lotus, winged heart, bow, star
+and petal illustrations are SVG files in `images/`.
 
-Save art in images/art/ and cosplay photos in images/cosplay/. Add each entry to creativeWork.artwork or creativeWork.cosplay respectively. For example, after saving a drawing as images/art/lotus.webp, use
+Use the bottom-right pause button to stop the petals or resume them. The site
+remembers this preference on the same browser when local storage is available.
+With reduced motion enabled in system settings, the animation stays off.
 
-```json
-{"title":"Lotus study","image":"images/art/lotus.webp","alt":"A pink lotus drawn in colored pencil"}
+## Run Locally
+
+From the project folder, start a local server:
+
+```bash
+python -m http.server 3000
 ```
 
-Optional caption and credit fields appear beneath the title. Use only images you have permission to publish.
+Then open <http://localhost:3000/> in a browser.
 
+The page is not intended to run reliably by opening `index.html` directly
+because the JavaScript fetches local JSON data.
+
+## Update the Portfolio
+
+Edit `data/portfolio.json` to change the personal information, skills, projects,
+education, and social links.
+
+To add a project, duplicate an existing object inside the `projects` array and
+update its title, description, image, alt text, technologies, category, and
+link.
+
+## Creative Work
+
+The homepage navigation links to `creative.html`.
+
+To add an artwork or cosplay piece:
+
+1. Place the approved image in `images/`.
+2. Add an object to `creativeWork.artwork` or `creativeWork.cosplay`.
+3. Include a `title`, relative `image` path, and descriptive `alt` text.
+4. Optionally include `caption` and `credit`.
+
+Empty collections display a “coming soon” message.
+
+## Project Structure
+
+- `index.html` — Main portfolio page
+- `creative.html` — Creative work gallery
+- `css/` — Main and creative gallery styles
+- `js/` — Portfolio and gallery scripts
+- `data/portfolio.json` — Portfolio content
+- `images/` — Profile, project, and background images
+
+## Deployment
+
+The project can be hosted with GitHub Pages:
+
+1. Push the project files to the `main` branch.
+2. Open **Settings → Pages** in the GitHub repository.
+3. Select `main` as the branch and `/ (root)` as the folder.
+4. Save and wait for GitHub Pages to publish the site.

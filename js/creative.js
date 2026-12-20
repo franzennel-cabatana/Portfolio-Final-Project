@@ -5,6 +5,7 @@ function galleryCard(item) {
   const imageUrl = new URL(item.image, document.baseURI);
   if (imageUrl.origin !== location.origin || !['https:', 'http:'].includes(imageUrl.protocol)) return null;
   const figure = document.createElement('figure');
+  figure.className = 'glass';
   const image = document.createElement('img');
   image.src = imageUrl.href;
   image.alt = item.alt || item.title;

@@ -4,35 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An artwork and cosplay gallery from the Lotus portfolio.">
-  <title>Creative Work | Lotus Portfolio</title>
+  <link rel="icon" href="images/pixel-lotus.svg">
+    <title>Creative Work | Lotus Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/creative.css">
   <script defer src="js/creative.js"></script>
+  <script defer src="js/petals.js"></script>
 </head>
 <body class="creative">
   <a class="skip-link" href="#content">Skip to content</a>
   <header>
     <a id="brand" href="index.html">
-      <svg aria-hidden="true" width="38" height="32" viewBox="0 0 50 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M25 36Q8 20 25 2Q42 20 25 36ZM25 36Q4 33 6 10Q24 14 25 36Q26 14 44 10Q46 33 25 36ZM25 36Q5 40 1 22L8 24M25 36Q45 40 49 22L42 24"/></svg>
+      <img src="images/pixel-lotus.svg" width="48" height="39" alt="">
       Lotus Portfolio
     </a>
     <a class="projects-link" href="index.html#projects">Projects</a>
   </header>
   <main id="content">
     <section class="creative-hero" aria-labelledby="creative-title">
-      <small>Beyond the code</small>
-      <h1 id="creative-title">Creative Work</h1>
-      <p>A space for artwork, costumes, and the details that bring them to life.</p>
-      <div class="gallery-jumps" aria-label="Gallery sections"><a href="#artwork">Art</a><a href="#cosplay">Cosplay</a></div>
+      <div class="glass hero-panel">
+        <small>Beyond the code</small>
+        <h1 id="creative-title">Creative Work</h1>
+        <p>A space for artwork, costumes, and the details that bring them to life.</p>
+        <div class="gallery-jumps" aria-label="Gallery sections"><a href="#artwork">Artwork</a><a href="#cosplay">Cosplay</a></div>
+      </div>
     </section>
     <div class="creative-collections">
       <section id="artwork" aria-labelledby="artwork-title">
-        <h2 id="artwork-title">Art</h2>
+        <h2 id="artwork-title">Artwork</h2>
         <p class="collection-intro">Sketches, illustrations, and finished pieces.</p>
         <div id="artwork-gallery" class="creative-gallery">
-          <div class="gallery-empty">
+          <div class="glass gallery-empty">
             <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="8" width="36" height="32" rx="4"/><path d="m7 34 10-10 8 8 6-6 10 10"/><circle cx="30" cy="18" r="4"/></svg>
-            <p>No art uploaded yet.</p>
+            <p>Artwork coming soon.</p>
           </div>
         </div>
       </section>
@@ -40,9 +44,9 @@
         <h2 id="cosplay-title">Cosplay</h2>
         <p class="collection-intro">Costumes, styling, and behind-the-scenes details.</p>
         <div id="cosplay-gallery" class="creative-gallery">
-          <div class="gallery-empty">
+          <div class="glass gallery-empty">
             <svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 7a4 4 0 1 1 4 4c-2 0-4 2-4 5v3L7 30a3 3 0 0 0 2 5h30a3 3 0 0 0 2-5L24 19"/><path d="m37 5 2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
-            <p>No cosplay photos uploaded yet.</p>
+            <p>Cosplay photos coming soon.</p>
           </div>
         </div>
       </section>
