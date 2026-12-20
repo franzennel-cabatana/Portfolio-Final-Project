@@ -4,7 +4,8 @@ A personal portfolio for Franzennel C. Cabataña, a 3rd-year IT student and web
 designer. The site presents selected projects, skills, education, contact
 information, and creative work.
 
-##Online Viewing
+## Online Viewing
+
 The portfolio site is also available on Render and GithubPages
 
 Render link:
@@ -48,27 +49,6 @@ Then open <http://localhost:3000/> in a browser.
 The page is not intended to run reliably by opening `index.html` directly
 because the JavaScript fetches local JSON data.
 
-## Update the Portfolio
-
-Edit `data/portfolio.json` to change the personal information, skills, projects,
-education, and social links.
-
-To add a project, duplicate an existing object inside the `projects` array and
-update its title, description, image, alt text, technologies, category, and
-link.
-
-## Creative Work
-
-The homepage navigation links to `creative.html`.
-
-To add an artwork or cosplay piece:
-
-1. Place the approved image in `images/`.
-2. Add an object to `creativeWork.artwork` or `creativeWork.cosplay`.
-3. Include a `title`, relative `image` path, and descriptive `alt` text.
-4. Optionally include `caption` and `credit`.
-
-Empty collections display a “coming soon” message.
 
 ## Project Structure
 
@@ -78,12 +58,3 @@ Empty collections display a “coming soon” message.
 - `js/` — Portfolio and gallery scripts
 - `data/portfolio.json` — Portfolio content
 - `images/` — Profile, project, and background images
-
-## Deployment
-
-The project can be hosted with GitHub Pages:
-
-1. Push the project files to the `main` branch.
-2. Open **Settings → Pages** in the GitHub repository.
-3. Select `main` as the branch and `/ (root)` as the folder.
-4. Save and wait for GitHub Pages to publish the site.
