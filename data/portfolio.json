@@ -2,10 +2,10 @@
   "personalInfo": {
     "name": "Franzennel C. Cabataña",
     "role": "3rd Year IT Student & Web Designer",
-    "tagline": "I turn everyday ideas into websites, from booking a flight to finding a cosplay costume.",
+    "tagline": "I build creative websites inspired by the everyday life.",
     "about": "I started learning HTML to pour my creative ideas into reality. Now I study information technology and explore how typography, color and accessible code can make everyday tools easier to use. My goal is to work as a front-end developer.",
-    "image": "images/profile.svg",
-    "alt": "Illustrated profile avatar",
+    "image": "images/profile.jpg",
+    "alt": "Portrait of Franzennel C. Cabataña",
     "email": "franzennelc@gmail.com"
   },
   "skills": [
@@ -91,10 +91,10 @@
     {
       "title": "GitHub",
       "link": "https://github.com/franzennel-cabatana"
+    },
+    {
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/"
     }
-  ],
-  "creativeWork": {
-    "artwork": [],
-    "cosplay": []
-  }
+  ]
 }

@@ -1,11 +1,6 @@
 const $ = (selector) => document.querySelector(selector);
 
-const lotus = `
-  <svg width="46" height="38" viewBox="0 0 50 40" fill="none"
-    stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-    <path d="M25 36Q8 20 25 2Q42 20 25 36ZM25 36Q4 33 6 10Q24 14 25 36Q26 14 44 10Q46 33 25 36ZM25 36Q5 40 1 22L8 24M25 36Q45 40 49 22L42 24"/>
-  </svg>
-`;
+const lotus = '<img src="images/pixel-lotus.svg" width="48" height="39" alt="">';
 
 function render({ personalInfo: p, projects, education, skills, socialLinks }) {
   document.title = `${p.name} | ${p.role}`;
@@ -20,13 +15,18 @@ function render({ personalInfo: p, projects, education, skills, socialLinks }) {
     .join("");
 
   $("#home").innerHTML = `
-    <small>Hello, I’m</small>
-    <h1 id="home-title">${p.name}</h1>
-    <em>${p.role}</em>
-    <p>${p.tagline}</p>
-    <div class="actions">
-      <a class="solid" href="#projects">View projects <span>↓</span></a>
-      <a href="#contact">Get in touch <span>→</span></a>
+    <div class="glass hero-panel">
+      <small>Hello, I’m</small>
+      <div class="intro">
+        <div class="portrait"><img src="${p.image}" alt="${p.alt}"></div>
+        <h1 id="home-title">${p.name}</h1>
+      </div>
+      <em>${p.role}</em>
+      <p>${p.tagline}</p>
+      <div class="actions">
+        <a class="solid" href="#projects">View projects <span>↓</span></a>
+        <a href="#contact">Get in touch <span>→</span></a>
+      </div>
     </div>
   `;
 
@@ -52,13 +52,13 @@ function render({ personalInfo: p, projects, education, skills, socialLinks }) {
       $(".grid").innerHTML = projects
         .filter((project) => category === "All" || (project.category || "Other") === category)
         .map((project) => `
-          <article>
+          <article class="glass">
             <a href="${project.link}">
               <img src="${project.image}" alt="${project.alt || project.title}">
               <h3>${project.title} →</h3>
             </a>
             <p>${project.description}</p>
-            ${project.technologies.join(" · ")}
+            <span class="technologies">${project.technologies.join(" · ")}</span>
           </article>
         `)
         .join("");
@@ -79,7 +79,7 @@ function render({ personalInfo: p, projects, education, skills, socialLinks }) {
     <div class="grid">
       ${skills
         .map((skill) => `
-          <article>
+          <article class="glass">
             <h3>${skill.title}</h3>
             ${skill.items.join(" · ")}
           </article>
@@ -92,7 +92,7 @@ function render({ personalInfo: p, projects, education, skills, socialLinks }) {
     <h2 id="education-title">Education</h2>
     ${education
       .map((item) => `
-        <article>
+        <article class="glass">
           <h3>${item.program}</h3>
           ${item.institution} · ${item.dates}
           <p>${item.description}</p>
@@ -148,11 +148,13 @@ function render({ personalInfo: p, projects, education, skills, socialLinks }) {
     }
 
     for (const link of $("#links").children) {
-      link.classList.toggle("active", link.hash === "#" + current.id);
+      if (link.hash === "#" + current.id) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
     }
   }
 
   window.addEventListener("scroll", updateActiveSection);
+  window.addEventListener("resize", updateActiveSection);
   updateActiveSection();
 }
 
