@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Petal Palette</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main class="demo-page">
+      <a href="index.html#projects">← Portfolio</a>
+      <img class="demo-image" alt="Illustration of layered pink petals" src="images/petal.svg">
+      <h2>Petal Palette</h2>
+      <p>Tap a color to copy its hex code.</p>
+      <output role="status"></output>
+
+      <script>
+        const colors = ["#F6D6CD", "#F3ABB8", "#FFDB93", "#C7D8B8", "#82ADB0"];
+        const output = document.querySelector("output");
+
+        for (const color of colors) {
+          const button = document.createElement("button");
+          button.className = "swatch";
+          button.style.background = color;
+          button.textContent = color;
+          button.onclick = async () => {
+            try {
+              await navigator.clipboard.writeText(color);
+              output.textContent = "Copied " + color;
+            } catch {
+              prompt("Copy color", color);
+            }
+          };
+          document.querySelector("main").append(button);
+        }
+      </script>
+    </main>
+  </body>
+</html>

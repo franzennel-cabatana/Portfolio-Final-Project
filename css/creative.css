@@ -1,0 +1,57 @@
+.creative-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #e7eee3;
+  border-bottom: 1px solid #c6d4c9;
+}
+.creative-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 48%;
+  z-index: -1;
+  background: linear-gradient(90deg,#e7eee3,transparent 60%),url(../images/pond.webp) center 58%/cover;
+}
+.creative-hero h1 {font-size:clamp(3.15rem,8vw,7rem);margin-block:.18em}
+.creative-hero p {max-width:30rem}
+.gallery-jumps {display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.65rem}
+.gallery-jumps a,.projects-link {border:1px solid var(--green);border-radius:100px;padding:.5rem 1rem}
+.gallery-jumps a:hover,.projects-link:hover {background:var(--green);color:white}
+.creative-collections {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(2rem,6vw,6rem);
+  padding:clamp(2.5rem,6vw,5rem) max(7%,(100vw - 1240px)/2);
+}
+.creative-collections section {padding:0}
+.collection-intro {margin-top:.5rem}
+.creative-gallery {display:grid;gap:1rem}
+.gallery-empty {
+  min-height:12rem;
+  display:grid;
+  place-content:center;
+  justify-items:center;
+  gap:.65rem;
+  background:#edf2e9;
+  border:1px dashed #8ca799;
+  border-radius:20px;
+  padding:1rem;
+  text-align:center;
+}
+#cosplay .gallery-empty {background:#f5eae9;border-color:#b79599}
+.gallery-empty svg {width:2.65rem}
+.gallery-empty p {margin:0;font-size:1rem}
+.creative-gallery figure {margin:0;border:1px solid #ccd8ce;border-radius:20px;overflow:hidden;background:#fffdf7}
+.creative-gallery img {aspect-ratio:4/3;object-fit:contain;background:#edf2e9;border-radius:0}
+.creative-gallery figcaption {padding:.85rem 1rem 1rem}
+.creative-gallery h3 {margin:.2rem 0;font-size:1.55rem}
+.creative-gallery figcaption p {margin:.35rem 0 0;font-size:1rem}
+.gallery-status:not(:empty) {padding-inline:7%}
+.skip-link {position:absolute;top:.5rem;left:.5rem;transform:translateY(-200%);background:var(--paper);padding:.5rem .75rem;z-index:5}
+.skip-link:focus {transform:none}
+@media(max-width:700px){
+  .creative-hero::before {inset:0 0 0 28%;opacity:.24}
+  .creative-collections {grid-template-columns:1fr;row-gap:2.5rem}
+  .creative #brand {font-size:clamp(1rem,5vw,1.375rem);gap:.35rem}
+  .creative #brand svg {width:1.85rem}
+}

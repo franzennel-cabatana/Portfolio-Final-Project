@@ -1,0 +1,100 @@
+{
+  "personalInfo": {
+    "name": "Franzennel C. Cabataña",
+    "role": "3rd Year IT Student & Web Designer",
+    "tagline": "I turn everyday ideas into websites, from booking a flight to finding a cosplay costume.",
+    "about": "I started learning HTML to pour my creative ideas into reality. Now I study information technology and explore how typography, color and accessible code can make everyday tools easier to use. My goal is to work as a front-end developer.",
+    "image": "images/profile.svg",
+    "alt": "Illustrated profile avatar",
+    "email": "franzennelc@gmail.com"
+  },
+  "skills": [
+    {
+      "title": "Development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Design",
+      "items": [
+        "Wireframing",
+        "Typography",
+        "Prototyping",
+        "Drawing",
+        "Color Theory"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Git",
+        "Figma",
+        "VS Code",
+        "Canva",
+        "ibisPaint X"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "AirLink",
+      "description": "Search domestic flights in the Philippines, compare fares across cabin classes and book a seat.",
+      "image": "images/airlink.webp",
+      "alt": "AirLink’s white airplane logo on blue",
+      "technologies": [
+        "Nuxt",
+        "Vue",
+        "JavaScript"
+      ],
+      "category": "Travel",
+      "link": "https://airlink-frontend-n4tg.onrender.com/"
+    },
+    {
+      "title": "Rent-A-Cos",
+      "description": "A cosplay rental marketplace where renters browse costumes and check dates, and owners manage their storefront and rental calendar.",
+      "image": "images/rent-a-cos.webp",
+      "alt": "Rent-A-Cos lotus logo",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Supabase"
+      ],
+      "category": "Cosplay",
+      "link": "https://github.com/franzennel-cabatana/Rent-A-Cos"
+    },
+    {
+      "title": "Home Protection System",
+      "description": "A CSC 126 webcam prototype that tracks motion, recognizes registered faces and sounds an alarm when it detects an unfamiliar face.",
+      "image": "images/home-protection.svg",
+      "alt": "A camera lens inside a green shield",
+      "technologies": [
+        "Python",
+        "OpenCV",
+        "NumPy"
+      ],
+      "category": "Computer Vision",
+      "link": "https://github.com/franzennel-cabatana/CSC126Midterms"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "BS in Information Technology",
+      "dates": "2024 – Present",
+      "description": "Studying web development, user interface design and database fundamentals."
+    }
+  ],
+  "socialLinks": [
+    {
+      "title": "GitHub",
+      "link": "https://github.com/franzennel-cabatana"
+    }
+  ],
+  "creativeWork": {
+    "artwork": [],
+    "cosplay": []
+  }
+}

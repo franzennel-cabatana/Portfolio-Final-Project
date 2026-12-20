@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stillwater</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main class="demo-page">
+      <a href="index.html#projects">← Portfolio</a>
+      <img class="demo-image" alt="Illustration of sunrise over water" src="images/water.svg">
+      <h2>Stillwater</h2>
+      <p>Inhale as the circle grows for four seconds. Exhale as it shrinks for four.</p>
+      <div class="breathing-circle" aria-hidden="true"></div>
+      <button
+        type="button"
+        onclick="
+          const circle = document.querySelector('.breathing-circle');
+          const paused = circle.style.animationPlayState === 'paused';
+          circle.style.animationPlayState = paused ? 'running' : 'paused';
+          this.textContent = paused ? 'Pause' : 'Resume';
+        "
+      >Pause</button>
+    </main>
+  </body>
+</html>

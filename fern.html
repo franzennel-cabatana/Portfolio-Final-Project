@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fern &amp; Field</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main class="demo-page">
+      <a href="index.html#projects">← Portfolio</a>
+      <img class="demo-image" alt="Illustration of fern leaves" src="images/fern.svg">
+      <h2>Fern &amp; Field</h2>
+      <p>Choose your window light.</p>
+      <select aria-label="Light level" onchange="document.querySelector('output').textContent = this.value">
+        <option value="ZZ plant or snake plant">Low</option>
+        <option value="Boston fern or pothos">Indirect</option>
+        <option value="Jade plant or aloe">Direct sun</option>
+      </select>
+      <p><output>ZZ plant or snake plant</output></p>
+    </main>
+  </body>
+</html>
