@@ -1,4 +1,4 @@
-# Lotus Portfolio
+# Final Project Portfolio
 
 Franzennel C. Cabataña · IT 110 · Caraga State University
 
@@ -26,6 +26,3 @@ Save art in images/art/ and cosplay photos in images/cosplay/. Add each entry to
 
 Optional caption and credit fields appear beneath the title. Use only images you have permission to publish.
 
-## Credits
-
-OpenAI generated the lotus background and assisted with code and illustrations. Project logos come from the linked AirLink site and Rent-A-Cos repository.
