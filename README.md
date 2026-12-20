@@ -4,6 +4,15 @@ A personal portfolio for Franzennel C. Cabataña, a 3rd-year IT student and web
 designer. The site presents selected projects, skills, education, contact
 information, and creative work.
 
+##Online Viewing
+The portfolio site is also available on Render and GithubPages
+
+Render link:
+https://franzennels-portfolio.onrender.com
+
+GithubPages link:
+https://franzennel-cabatana.github.io/Portfolio-Final-Project/index.html
+
 ## Features
 
 - Responsive layout built with HTML, CSS Grid, and Flexbox
