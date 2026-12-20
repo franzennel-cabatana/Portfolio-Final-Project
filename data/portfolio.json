@@ -93,8 +93,48 @@
       "link": "https://github.com/franzennel-cabatana"
     },
     {
-      "title": "LinkedIn",
-      "link": "https://www.linkedin.com/"
+      "title": "Cosplay Instagram",
+      "link": "https://www.instagram.com/hasu.no.hanako/"
+    },
+    {
+      "title": "Cosplay Facebook",
+      "link": "https://web.facebook.com/hanankokokrunch"
+    }
+  ],
+  "creativeWork": {
+  "artwork": [
+    {
+      "title": "Venom",
+      "image": "images/art1.jpg",
+      "alt": "My digital illustration",
+      "caption": "Created using ibisPaint X."
+    },
+    {
+      "title": "Character Design",
+      "image": "images/art2.jpg",
+      "alt": "My original character design",
+      "caption": "An original character illustration."
+    }
+  ],
+  "cosplay": [
+    {
+      "title": "Klee (Blossoming Starlight Skin) from Genshin Ipact" ,
+      "image": "images/Klee-1.jpg",
+      "alt": "My first cosplay photoshoot",
+      "caption": "Spark Knight Klee of the Knights of Favonius"
+    },
+     {
+      "title": "Kazuha from Genshin Ipact" ,
+      "image": "images/Kazuha-1.jpg",
+      "alt": "My first cosplay photoshoot",
+      "caption": "The wandering samurai of Inazuma's fallen Kaedehara Clan"
+    },
+    {
+      "title": "Velvette from Hazbin Hotel",
+      "image": "images/Velvette-1.jpg",
+      "alt": "My convention cosplay",
+      "caption": "The loud, fashion-obsessed Social Media Overlord of Hazbin Hotel—and the doll-demon 'backbone' of The Vees—who runs Hell's trends, PR, and potion-backed clout."
     }
   ]
+}
 }
